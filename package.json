@@ -1,0 +1,25 @@
+{
+  "name": "merge-puzzle",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "プラネットマージ - 惑星を合体させて育てるパズル",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "cap:sync": "npm run build && cap sync android",
+    "cap:open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^6.2.0",
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1",
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.1",
+    "vite": "^5.4.0"
+  }
+}

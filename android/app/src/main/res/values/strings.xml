@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">プラネットマージ</string>
+    <string name="title_activity_main">プラネットマージ</string>
+    <string name="package_name">com.morohara.mergepuzzle</string>
+    <string name="custom_url_scheme">com.morohara.mergepuzzle</string>
+</resources>

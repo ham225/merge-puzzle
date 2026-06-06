@@ -1,0 +1,8 @@
+{
+  "appId": "com.morohara.mergepuzzle",
+  "appName": "プラネットマージ",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
